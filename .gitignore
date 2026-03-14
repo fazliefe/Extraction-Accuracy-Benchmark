@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+results/
+vectorstore_data/
+*.tmp
+.venv/
+venv/
